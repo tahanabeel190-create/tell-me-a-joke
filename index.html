@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasya Dukaan – Joke App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="app">
+
+        <header>
+            <h1><i class="fas fa-laugh"></i> Hasya Dukaan</h1>
+            <p class="tagline">Har joke mein hasi guarantee 😄</p>
+
+            <div class="language-select">
+                <label>Language:</label>
+                <select id="lang">
+                    <option value="both">Hindi + English</option>
+                    <option value="hindi">Only Hindi</option>
+                    <option value="english">Only English</option>
+                </select>
+            </div>
+        </header>
+
+        <main>
+            <div class="joke-card">
+                <div class="joke-number">#<span id="joke-count">1</span></div>
+
+                <div class="joke-text" id="joke-text"></div>
+                <div class="joke-translation" id="joke-translation"></div>
+
+                <div class="joke-category">
+                    <i class="fas fa-tag"></i>
+                    <span>General</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="btn joke-btn" id="get-joke-btn">
+                    <i class="fas fa-microphone"></i> New Joke
+                </button>
+
+                <button class="btn favorite-btn" id="favorite-btn">
+                    <i class="far fa-heart"></i> Favorite
+                </button>
+
+                <button class="btn share-btn" id="share-btn">
+                    <i class="fas fa-share"></i> Share
+                </button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <h3 id="total-jokes">0</h3>
+                    <p>Total Jokes</p>
+                </div>
+                <div class="stat-box">
+                    <h3 id="favorites">0</h3>
+                    <p>Favorites</p>
+                </div>
+                <div class="stat-box">
+                    <h3 id="today-jokes">0</h3>
+                    <p>Today</p>
+                </div>
+            </div>
+
+            <div class="favorites-section">
+                <h3><i class="fas fa-bookmark"></i> Favorite Jokes</h3>
+                <div id="favorites-list"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ in India</p>
+        </footer>
+
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
